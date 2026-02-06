@@ -1,0 +1,8 @@
+
+{
+  "name": "Yen's Birthday Celebration",
+  "description": "An interactive birthday experience with a candle that reacts to real-time blowing via the microphone, featuring a special message for Yen.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
